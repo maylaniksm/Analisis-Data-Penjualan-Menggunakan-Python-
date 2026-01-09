@@ -9,7 +9,7 @@
 
 **Proyek Analisis Komprehensif untuk Memahami Pola Penjualan, Tren Pelanggan, dan Strategi Promosi**
 
-[📚 Lihat Notebook](#) • [📊 Dataset](#dataset) • [🎥 Video Presentasi](https://youtu.be/ecR8kIfzKg4)
+[📚 Lihat Notebook](https://colab.research.google.com/drive/1huFTcvDGtSPbKCkwXVq-W4AhgEtaFZo_?usp=sharing) • [📊 Dataset](https://www.kaggle.com/datasets/beekiran/sales-data-analysis?resource=download) • [🎥 Video Presentasi](https://youtu.be/ecR8kIfzKg4)
 
 </div>
 
