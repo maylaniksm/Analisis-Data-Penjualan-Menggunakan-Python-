@@ -315,8 +315,8 @@ Proyek ini dapat dikembangkan lebih lanjut dengan:
 
 - 🎓 NIM: 202210370311123
 - 📚 Kelas: Pemodelan dan Simulasi Data C
-- 💼 [LinkedIn](#)
-- 📧 [Email](#)
+- 💼 [LinkedIn](https://www.linkedin.com/in/maylani-kusuma-wardhani-0444851aa)
+- 📧 [Email](maylaniwardhani@gmail.com)
 
 ---
 
